@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Стикер к ответу · Gifka</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <main>
+    <header><span>Gifka</span> <small>Демо для чата</small></header>
+    <h1>Стикер к ответу</h1>
+    <p>Подберите реакцию и посмотрите, как она выглядит рядом с текстом. Сообщение останется здесь.</p>
+    <div class="columns">
+      <section aria-label="Поиск стикеров">
+        <form>
+          <label for="query">Что выразить?</label>
+          <div class="line">
+            <input id="query" type="search" value="спасибо" required maxlength="100" autocomplete="off">
+            <button type="submit">Найти</button>
+          </div>
+        </form>
+        <div class="chips">
+          <button type="button">Спасибо</button>
+          <button type="button">Ура</button>
+          <button type="button">До встречи</button>
+        </div>
+        <p id="status" role="status">Нажмите «Найти» или выберите фразу.</p>
+        <div id="grid" role="group" aria-label="Результаты"></div>
+        <small>Гифки: <a href="https://gifka.me/" target="_blank" rel="noopener">gifka.me</a></small>
+      </section>
+      <section class="draft" aria-label="Черновик ответа">
+        <label for="reply">Ваш черновик</label>
+        <textarea id="reply" rows="3" maxlength="500">Всё получилось, спасибо за помощь!</textarea>
+        <div id="placeholder">Выберите стикер в результатах</div>
+        <div id="chosen" hidden>
+          <img id="image" alt="">
+          <p id="name"></p>
+          <div class="actions">
+            <button id="motion" type="button">Оживить</button>
+            <button id="clear" type="button">Убрать</button>
+          </div>
+          <a id="open" target="_blank" rel="noopener">Открыть на Gifka ↗</a>
+        </div>
+        <p id="note" role="status"></p>
+        <small>В каталог уходит только поисковая фраза. Текст ответа не сохраняется.</small>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

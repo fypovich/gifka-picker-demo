@@ -1,0 +1,35 @@
+* { box-sizing: border-box }
+body { margin: 0; background: #101117; color: #f6f7fb; font: 16px/1.5 system-ui, sans-serif }
+main { width: min(940px, 94%); margin: clamp(18px, 5vw, 64px) auto }
+header, .line, .chips, .actions { display: flex; align-items: center; flex-wrap: wrap; gap: .55rem }
+header span { color: #c8fa42; font-size: 1.4rem; font-weight: 850; letter-spacing: -.06em }
+h1 { margin: 1.2rem 0 0; font-size: clamp(1.9rem, 5vw, 3.2rem); line-height: 1.08; letter-spacing: -.05em }
+p { margin: .6rem 0 1.3rem; color: #c7c9d6 }
+small, #status, #note { font-size: .88rem; color: #b7bbcc }
+#note:empty { display: none }
+.columns { display: grid; grid-template-columns: 1.3fr 1fr; gap: 1rem }
+section { padding: clamp(14px, 3vw, 26px); border-radius: 22px; background: #1c1e28; min-width: 0 }
+.draft { background: #222636 }
+button, input, textarea { font: inherit; border: 0; border-radius: 12px; color: inherit; padding: .68rem .9rem }
+input, textarea { background: #101117; width: 100%; min-width: 0 }
+textarea { resize: vertical }
+input { flex: 1 }
+label { display: block; font-weight: 700; margin-bottom: .65rem }
+button { cursor: pointer; background: #343749; min-height: 44px }
+button:hover { background: #464b62 }
+button[type=submit] { background: #c8fa42; color: #13170a; font-weight: 700 }
+button:disabled { opacity: .6; cursor: default }
+.chips { margin: .6rem 0 }
+.chips button { font-size: .88rem; border-radius: 32px }
+#grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; margin-bottom: .6rem }
+#grid button { display: grid; padding: .28rem; aspect-ratio: 1; background: #292c3b; border: 2px solid transparent; overflow: hidden }
+#grid button:hover { border-color: #9da2bd }
+#grid [aria-pressed=true] { border-color: #c8fa42 }
+#grid img { width: 100%; height: 100%; object-fit: contain; min-width: 0; min-height: 0 }
+#placeholder, #chosen { text-align: center; margin: 1rem 0; border-radius: 16px; background: #161924; padding: 1.1rem }
+#placeholder { color: #b7bbcc; padding-block: 4rem }
+#image { width: min(168px, 100%); aspect-ratio: 1; object-fit: contain }
+.actions { justify-content: center; margin-bottom: 1rem }
+a { color: #c8fa42; text-underline-offset: .15em }
+:focus-visible { outline: 3px solid #95d7fe; outline-offset: 3px }
+@media (max-width: 720px) { .columns { grid-template-columns: 1fr } }
